@@ -1,7 +1,7 @@
 # ComponentOptions
 ## Properties
-### .UseTags: boolean
-Whether or not to use the component's name as a CollectionService tag and track when the tag is added/removed. True by default.  
+### .UseTags: boolean = true
+Whether or not to use the component's name as a CollectionService tag and track when the tag is added/removed.
 ![example code](https://github.com/R-unic/componentize/assets/49625808/7c52b49d-f099-49c4-8042-b23b9cbe278d)  
 
 # ComponentDef
