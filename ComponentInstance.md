@@ -1,10 +1,10 @@
 # Properties
-## ._janitor: Janitor
-The janitor used to clean up the component.
 ## .Instance: Instance
 The instance attached to the component.
 ## Attributes: { [string]: AttributeValue }
 A modifiable record of attributes from the attached instance.
+## ._janitor: Janitor
+The janitor used to clean up the component.
 
 # Methods
 ## .new(instance: Instance, def: ComponentDef): ComponentInstance
