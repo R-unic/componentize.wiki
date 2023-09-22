@@ -1,5 +1,5 @@
 # Methods
-## .new(ComponentDef, options: ComponentOptions?): Component
+## .new(def: ComponentDef, options: ComponentOptions?): Component
 Creates a "ComponentInstance manager" per-se.  
 ![example code](https://github.com/R-unic/componentize/assets/49625808/cc959bd1-d98f-4d77-bb0e-1dd21166fe57)
 ## .Load(module: ModuleScript): nil
