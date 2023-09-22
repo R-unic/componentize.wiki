@@ -18,7 +18,7 @@ Destroys the janitor and cleans up all properties.
 This method is called as soon as the component is attached to the instance.  
 ![example code](https://github.com/R-unic/componentize/assets/49625808/ff61dff0-144d-4281-8136-611ad39aa5f5)
 ## :Destroy(): nil
-This does not replace the original destroy method, so you do NOT need to destroy or clean up the janitor if you define a `:Destroy()` method.
+This does not replace the original destroy method, so you do NOT need to destroy or clean up the janitor if you define a `:Destroy()` method.  
 ![example code](https://github.com/R-unic/componentize/assets/49625808/fde551f8-a116-4e4f-a4bf-23169ebec27d)
 ## :Update(dt: number): nil
 This method is a shortcut to RunService and uses Heartbeat on the server, and RenderStepped on the client.  
