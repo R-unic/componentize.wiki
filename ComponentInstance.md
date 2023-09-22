@@ -24,7 +24,7 @@ This does not replace the original destroy method, so you do NOT need to destroy
 This method is a shortcut to RunService and uses Heartbeat on the server, and RenderStepped on the client.  
 ![example code](https://github.com/R-unic/componentize/assets/49625808/c1780282-763c-4eb5-b13c-b4b20ae3310c)
 
-## Instance Event Methods
+### Instance Event Methods
 You can automatically create a callback for events on the attached instance. The event connection is also automatically added to the janitor. For example, say we have a component called `Lava` that is linked to a `Part`. Since `Part` has an event called `Touched`, we can create a method on our component class called `Event_Touched`. This works for any valid event on the instance. Here's an example:  
 ![example code](https://github.com/R-unic/componentize/assets/49625808/8959e67f-e525-4132-936e-e309f417937e)  
 
