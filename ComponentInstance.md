@@ -1,6 +1,7 @@
 # Properties
 ## .Instance: Instance
-The instance attached to the component.
+The instance attached to the component.  
+![example code](https://github.com/R-unic/componentize/assets/49625808/9731daef-c1f8-4377-a6cc-5161d6288967)
 ## Attributes: { [string]: AttributeValue }
 A modifiable record of attributes from the attached instance.
 ## ._janitor: Janitor
