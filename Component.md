@@ -1,3 +1,4 @@
+## .new(ComponentDef, options: ComponentOptions?): Component
 ## .Load(module: ModuleScript): nil
 Loads a ModuleScript as a component.  
 ![example code](https://github.com/R-unic/componentize/assets/49625808/07786351-8f12-4c70-a690-97c6c9940cb7)
