@@ -1,1 +1,1 @@
-Welcome to the Componentize wiki!
+# Welcome to the Componentize Wiki!
