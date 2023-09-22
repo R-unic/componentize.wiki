@@ -5,8 +5,8 @@ Whether or not to use the component's name as a CollectionService tag and track 
 ![example code](https://github.com/R-unic/componentize/assets/49625808/7c52b49d-f099-49c4-8042-b23b9cbe278d)  
 
 # ComponentDef
-![example code](https://github.com/R-unic/componentize/assets/49625808/056dd841-a253-4e0c-ae58-1e7f31b56dbe)  
-![example code](https://github.com/R-unic/componentize/assets/49625808/3ada39da-a40c-4650-be28-6b8064722ded)  
+![example code](https://github.com/R-unic/componentize/assets/49625808/c6e79935-1fa5-44ab-b495-66a1ddbfda8b)  
+![example code](https://github.com/R-unic/componentize/assets/49625808/68aa5c42-417f-494e-b15b-56e20b84f14b)  
 ## Methods
 ### :AddToJanitor<T>(object: T, methodName: (string | true)?, index: any?): T
 Adds an object to the component's janitor, this is functionally the same as calling `self._janitor:Add()`.
