@@ -1,0 +1,1 @@
+.new(instance: Instance, def: ComponentDef): ComponentInstance
