@@ -1,7 +1,7 @@
 # Methods
 ## .new(ComponentDef, options: ComponentOptions?): Component
 Creates a "ComponentInstance manager" per-se.  
-![example code](https://github.com/R-unic/componentize/assets/49625808/7f90d291-96fd-43cb-81f9-5694fc9c3f5f)
+![example code](https://github.com/R-unic/componentize/assets/49625808/cc959bd1-d98f-4d77-bb0e-1dd21166fe57)
 ## .Load(module: ModuleScript): nil
 Loads a ModuleScript as a component.  
 ![example code](https://github.com/R-unic/componentize/assets/49625808/07786351-8f12-4c70-a690-97c6c9940cb7)
