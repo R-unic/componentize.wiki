@@ -28,5 +28,6 @@ This method is a shortcut to RunService and uses Heartbeat on the server, and Re
 You can automatically create a callback for events on the attached instance. The event connection is also automatically added to the janitor. For example, say we have a component called `Lava` that is linked to a `Part`. Since `Part` has an event called `Touched`, we can create a method on our component class called `Event_Touched`. This works for any valid event on the instance. Here's an example:  
 ![example code](https://github.com/R-unic/componentize/assets/49625808/8959e67f-e525-4132-936e-e309f417937e)  
 
-You can also create methods to listen to property changes using this format: `:Event_OnParentChanged(): nil`. This example would be functionally the same as `self.Instance:GetPropertyChangedSignal("Parent"):Connect(function() end)`. Here's an example:  
-![example code](https://github.com/R-unic/componentize/assets/49625808/ac7c1d33-cdba-4b3a-bf6a-e54a50e7d541)
+# Property Changed Methods
+You can also create methods to listen to property changes using this format: `:PropertyChanged_PropertyName(): nil`. This would be functionally the same as `self.Instance:GetPropertyChangedSignal("PropertyName"):Connect(function() end)`. Here's an example:  
+![example code](https://github.com/R-unic/componentize/assets/49625808/24f28a45-eddd-4428-a376-7e3a9434e069)
